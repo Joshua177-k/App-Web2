@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Elite Football Academy</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <div class="contenedor">
+
+
+        <h1>⚽ Elite Football Academy 🏆</h1>
+
+        <img src="{{ url_for('static', filename='images/logo.png') }}" alt="Logo Elite Football Academy" class="logo">
+
+
+        <h2>Formando a los campeones del mañana</h2>
+
+         <p>
+            Bienvenido a Elite Football Academy.
+            Inscribe a tu hijo y ayúdalo a desarrollar sus habilidades futbolísticas
+            con entrenadores profesionales.
+        </p>
+
+         <div class="estadisticas">
+
+            <h2>👥 Jugadores inscritos</h2>
+
+            <h1>{{ total }}</h1>
+
+            <p>Actualmente forman parte de Elite Football Academy.</p>
+
+        </div>
+
+       
+
+        <a href="/inscripcion">
+            <button>Comenzar inscripción</button>
+        </a>
+
+    </div>
+
+<footer>
+
+    © 2026 Elite Football Academy <br>
+
+    Desarrollado por Josué
+
+</footer>
+
+</body>
+
+</html>

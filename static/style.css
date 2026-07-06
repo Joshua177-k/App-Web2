@@ -1,0 +1,345 @@
+body{
+    margin:0;
+    background:#0A2540;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.contenedor{
+    width:900px;
+    max-width:90%;
+    margin:80px auto;
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    text-align:center;
+}
+
+h1{
+    color:#1565C0;
+    font-size:40px;
+}
+
+h2{
+    color:#444;
+}
+
+p{
+    font-size:18px;
+    color:#666;
+    line-height:1.6;
+}
+
+button{
+    margin-top:30px;
+    background:#1565C0;
+    color:white;
+    border:none;
+    padding:15px 35px;
+    border-radius:10px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1E88E5;
+}
+
+.logo{
+    width:150px;
+    margin-bottom:20px;
+}
+
+
+form{
+    margin-top:30px;
+}
+
+label{
+    font-weight:bold;
+    color:#1565C0;
+}
+
+input{
+    width:90%;
+    padding:12px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    font-size:16px;
+}
+
+input:focus{
+    outline:none;
+    border:2px solid #1565C0;
+}
+
+.categorias{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    margin:30px 0;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    border:2px solid #1565C0;
+    border-radius:15px;
+    padding:20px;
+    width:180px;
+    cursor:pointer;
+    text-align:center;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+    background:#EAF4FF;
+}
+
+.card input{
+    display:none;
+}
+
+.card h3{
+    color:#1565C0;
+    margin-bottom:10px;
+}
+
+.card h2{
+    color:#1565C0;
+}
+
+.card p{
+    color:#666;
+}
+
+.categorias input{
+    display:none;
+}
+
+#sub8:checked + .card,
+#sub12:checked + .card,
+#sub16:checked + .card{
+
+    background:#1565C0;
+    color:white;
+    border-color:#1565C0;
+    transform:scale(1.05);
+    box-shadow:0 0 20px rgba(21,101,192,.4);
+
+}
+
+#sub8:checked + .card h3,
+#sub12:checked + .card h3,
+#sub16:checked + .card h3,
+
+#sub8:checked + .card h2,
+#sub12:checked + .card h2,
+#sub16:checked + .card h2,
+
+#sub8:checked + .card p,
+#sub12:checked + .card p,
+#sub16:checked + .card p{
+
+    color:white;
+
+}
+
+
+.resumen{
+    width:400px;
+    margin:30px auto;
+    background:#EAF4FF;
+    padding:20px;
+    border-radius:15px;
+}
+
+.resumen h2{
+
+    color:#1565C0;
+
+}
+
+.resumen p{
+
+    font-size:18px;
+
+}
+
+.horario{
+    text-align:left;
+    width:fit-content;
+    margin:20px auto;
+}
+
+.horario label{
+    color:#1565C0;
+    font-weight:bold;
+}
+
+.resumen-confirmacion{
+
+    background:#EAF4FF;
+    border-radius:15px;
+    padding:25px;
+    width:500px;
+    max-width:90%;
+    margin:30px auto;
+    text-align:left;
+
+}
+
+.resumen-confirmacion p{
+
+    font-size:18px;
+    margin:15px 0;
+
+}
+
+.resumen-confirmacion hr{
+
+    border:none;
+    border-top:2px solid #1565C0;
+    margin:20px 0;
+
+}
+
+.resumen-confirmacion{
+
+    background:white;
+    border:3px solid #1565C0;
+    border-radius:20px;
+    padding:30px;
+    width:550px;
+    max-width:90%;
+    margin:30px auto;
+    box-shadow:0 0 25px rgba(0,0,0,.15);
+
+}
+
+.resumen-confirmacion h2{
+
+    color:#1565C0;
+
+}
+
+.resumen-confirmacion p{
+
+    font-size:18px;
+    margin:12px 0;
+
+}
+
+.codigo{
+
+    margin-top:30px;
+
+    font-size:34px;
+
+    letter-spacing:4px;
+
+    text-align:center;
+
+    color:#222;
+
+    font-family:monospace;
+
+}
+
+.pie{
+
+    margin-top:20px;
+
+    text-align:center;
+
+    color:gray;
+
+    font-size:14px;
+
+}
+
+.titulo-carne{
+
+    color:#1565C0;
+
+    letter-spacing:5px;
+
+    margin-top:-5px;
+
+    margin-bottom:25px;
+
+}
+
+.estadisticas{
+
+    width:300px;
+
+    margin:30px auto;
+
+    background:white;
+
+    border:3px solid #1565C0;
+
+    border-radius:20px;
+
+    padding:20px;
+
+    box-shadow:0 0 20px rgba(0,0,0,.15);
+
+}
+
+.estadisticas h1{
+
+    font-size:60px;
+
+    color:#1565C0;
+
+    margin:10px 0;
+
+}
+
+.estadisticas h2{
+
+    color:#1565C0;
+
+}
+
+.requisitos{
+
+    margin-top:40px;
+
+    background:#EAF4FF;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    text-align:left;
+
+}
+
+.requisitos h2{
+
+    color:#1565C0;
+
+}
+
+.requisitos li{
+
+    margin:10px 0;
+
+}
+
+footer{
+
+    margin-top:40px;
+
+    text-align:center;
+
+    color:gray;
+
+    font-size:14px;
+
+    padding:20px;
+
+}

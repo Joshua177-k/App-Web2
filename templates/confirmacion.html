@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Inscripción Confirmada</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="contenedor">
+
+    <h1>✅ ¡Inscripción Exitosa!</h1>
+
+    <img src="{{ url_for('static', filename='images/logo.png') }}" alt="Logo" class="logo">
+
+    <h3 class="titulo-carne">
+
+        ELITE PLAYER CARD
+
+    </h3>
+
+    <button onclick="window.print()">
+
+        🖨️ Imprimir Carné
+
+    </button>
+
+    <h2>Elite Football Academy 🏆</h2>
+
+    <h3 style="color:green;">
+        🟢 Cupo confirmado
+        </h3>
+
+        <p style="font-size:20px;">
+        🎉 ¡Bienvenido a Elite Football Academy!
+        </p>
+
+    <p>El jugador ha sido inscrito correctamente.</p>
+
+    <div class="resumen-confirmacion">
+
+        <h2 style="text-align:center;">🏆 CARNÉ DE INSCRIPCIÓN 🏆</h2>
+
+        <hr>
+
+        <p><strong>🆔 Código:</strong> #{{ numero }}</p>
+
+        <p><strong>👦 Jugador:</strong> {{ nombre }}</p>
+
+        <p><strong>🎂 Edad:</strong> {{ edad }} años</p>
+
+        <p><strong>👤 Acudiente:</strong> {{ acudiente }}</p>
+
+        <p><strong>📞 Teléfono:</strong> {{ telefono }}</p>
+
+        <hr>
+
+        <p><strong>⚽ Categoría:</strong> {{ categoria }}</p>
+
+        <p><strong>🕒 Horario:</strong> {{ horario }}</p>
+        <p><strong>📅 Inicio de entrenamientos:</strong> {{ inicio }}</p>
+
+        <p><strong>💵 Mensualidad:</strong> ${{ precio }}</p>
+
+        <hr>
+
+        <p><strong>📅 Fecha:</strong> {{ fecha }}</p>
+
+        <p><strong>🕒 Hora:</strong> {{ hora }}</p>
+
+        <div class="codigo">
+
+            ||||| || ||||| |||||| |||||
+
+        </div>
+
+        <p class="pie">
+
+            Elite Football Academy © 2026
+
+        </p>
+
+    </div>
+
+    <a href="/">
+        <button>🏠 Volver al inicio</button>
+    </a>
+
+    <br><br>
+
+        <button onclick="window.print()">
+        🖨️ Imprimir Carné
+        </button>
+
+        <br><br>
+
+        <a href="/inscripcion">
+            <button>
+                ➕ Nueva inscripción
+            </button>
+        </a>
+
+</div>
+
+<footer>
+
+    © 2026 Elite Football Academy <br>
+
+    Desarrollado por Josué
+
+</footer>
+
+</body>
+</html>

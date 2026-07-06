@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Inscripción</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+
+
+<div class="contenedor">
+
+    <h1>Formulario de inscripción ⚽</h1>
+
+    <p>Completa la información para inscribir al jugador.</p>
+
+    <form action="/confirmacion" method="POST">
+
+        <label>Nombre del niño</label><br>
+        <input type="text" name="nombre" required><br><br>
+
+        <label>Edad</label><br>
+        <input type="number"
+            name="edad"
+            min="5"
+            max="16"
+            required><br><br>
+
+        <label>Nombre del acudiente</label><br>
+        <input type="text" name="acudiente" required><br><br>
+
+        <label>Teléfono</label><br>
+        <input type="tel" name="telefono" required><br><br>
+
+        <label><strong>Selecciona una categoría</strong></label>
+
+        <div class="categorias">
+
+            <input type="radio" id="sub8" name="categoria" value="Sub-8" required>
+            <label for="sub8" class="card">
+                <h3>⚽ Sub-8</h3>
+                <p>5 a 8 años</p>
+                <h2>$50 USD</h2>
+
+                <p>
+                <strong>Cupos:</strong>
+
+                {% if cupo_sub8 > 50 %}
+                <span style="color:green;">🟢 {{ cupo_sub8 }}/100 disponibles</span>
+
+                {% elif cupo_sub8 > 20 %}
+                <span style="color:orange;">🟡 {{ cupo_sub8 }}/100 disponibles</span>
+
+                {% else %}
+                <span style="color:red;">🔴 {{ cupo_sub8 }}/100 disponibles</span>
+
+                {% endif %}
+                </p>
+            </label>
+
+            <input type="radio" id="sub12" name="categoria" value="Sub-12">
+            <label for="sub12" class="card">
+                <h3>🏃 Sub-12</h3>
+                <p>9 a 12 años</p>
+                <h2>$70 USD</h2>
+                <p>
+                <strong>Cupos:</strong>
+
+                {% if cupo_sub12 > 50 %}
+                <span style="color:green;">🟢 {{ cupo_sub12 }}/100 disponibles</span>
+
+                {% elif cupo_sub12 > 20 %}
+                <span style="color:orange;">🟡 {{ cupo_sub12 }}/100 disponibles</span>
+
+                {% else %}
+                <span style="color:red;">🔴 {{ cupo_sub12 }}/100 disponibles</span>
+
+                {% endif %}
+                </p>
+            </label>
+
+            <input type="radio" id="sub16" name="categoria" value="Sub-16">
+            <label for="sub16" class="card">
+                <h3>🏆 Sub-16</h3>
+                <p>13 a 16 años</p>
+                <h2>$90 USD</h2>
+                <p>
+                <strong>Cupos:</strong>
+
+                {% if cupo_sub16 > 50 %}
+                <span style="color:green;">🟢 {{ cupo_sub16 }}/100 disponibles</span>
+
+                {% elif cupo_sub16 > 20 %}
+                <span style="color:orange;">🟡 {{ cupo_sub16 }}/100 disponibles</span>
+
+                {% else %}
+                <span style="color:red;">🔴 {{ cupo_sub16 }}/100 disponibles</span>
+
+                {% endif %}
+                </p>
+            </label>
+
+        </div>
+
+        <div class="resumen">
+
+            <h2>Resumen de inscripción</h2>
+
+            <p>
+                <strong>Categoría:</strong>
+                <span id="categoriaSeleccionada">Ninguna</span>
+            </p>
+
+            <p>
+                <strong>Mensualidad:</strong>
+                <span id="precioSeleccionado">$0 USD</span>
+            </p>
+
+        </div>
+
+        <label><strong>Selecciona un horario</strong></label><br><br>
+
+        <div class="horario">
+
+            <input type="radio"
+                   id="manana"
+                   name="horario"
+                   value="Mañana (8:00 AM - 10:00 AM)"
+                   required>
+
+            <label for="manana">
+                🌅 Mañana (8:00 AM - 10:00 AM)
+            </label>
+
+            <br><br>
+
+            <input type="radio"
+                   id="tarde"
+                   name="horario"
+                   value="Tarde (3:00 PM - 5:00 PM)">
+
+            <label for="tarde">
+                🌇 Tarde (3:00 PM - 5:00 PM)
+            </label>
+
+        </div>
+
+        <br>
+
+        <button type="submit">Continuar</button>
+
+        <hr>
+
+        <div class="requisitos">
+
+            <h2>📌 Requisitos</h2>
+
+            <ul>
+
+                <li>✔ Llevar uniforme deportivo.</li>
+
+                <li>✔ Llevar hidratación.</li>
+
+                <li>✔ Llegar 15 minutos antes del entrenamiento.</li>
+
+                <li>✔ Respetar a entrenadores y compañeros.</li>
+
+            </ul>
+
+        </div>
+
+    </form>
+
+</div>
+
+<script>
+
+const categorias = document.querySelectorAll('input[name="categoria"]');
+
+const categoria = document.getElementById("categoriaSeleccionada");
+
+const precio = document.getElementById("precioSeleccionado");
+
+categorias.forEach(opcion => {
+
+    opcion.addEventListener("change", function(){
+
+        if(this.value=="Sub-8"){
+            categoria.textContent="⚽ Sub-8";
+            precio.textContent="$50 USD";
+        }
+
+        if(this.value=="Sub-12"){
+            categoria.textContent="🏃 Sub-12";
+            precio.textContent="$70 USD";
+        }
+
+        if(this.value=="Sub-16"){
+            categoria.textContent="🏆 Sub-16";
+            precio.textContent="$90 USD";
+        }
+
+    });
+
+});
+
+</script>
+
+<footer>
+
+    © 2026 Elite Football Academy <br>
+
+    Desarrollado por Josué
+
+</footer>
+
+</body>
+</html>
